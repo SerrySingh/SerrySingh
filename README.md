@@ -2,7 +2,7 @@
 
 <h1 align="center">Hi 👋, I'm SERRY SINGH</h1>
 
-<h3 align="center">A passionate DevOps Engineer from India</h3>
+<h3 align="center"> Expert DevOps Engineer </h3>
 
 <img align="right" alt="coding" width="400" src="https://flaskmedia.s3.amazonaws.com/giphy.gif"> 
 
@@ -20,7 +20,7 @@
 
 <div>
 <h3>
-DevOps Engineer with 3+ years of hands-on experience in AWS, Linux, CI/CD, Docker, Kubernetes, Terraform, Ansible and cloud infrastructure. Experienced in deploying, automating, monitoring and managing production applications and infrastructure. Skilled in Jenkins, GitHub Actions, GitLab CI/CD, Infrastructure as Code, Docker, Kubernetes, AWS, Nginx, Apache, Caddy, Cloudflare, SSL, DNS, databases, monitoring, logging, security hardening and backup automation. Hands-on experience with microservices, Laravel, Node.js, React, Next.js, CMS platforms and open-source applications. Experienced with AWS, Vercel, Coolify, Dokploy, VPS and self-hosted production environments.
+DevOps Engineer with hands-on experience in AWS, Linux, CI/CD, Docker, Kubernetes, Terraform, Ansible and cloud infrastructure. Experienced in deploying, automating, monitoring and managing production applications and infrastructure. Skilled in Jenkins, GitHub Actions, GitLab CI/CD, Infrastructure as Code, Docker, Kubernetes, AWS, Nginx, Apache, Caddy, Cloudflare, SSL, DNS, databases, monitoring, logging, security hardening and backup automation. Hands-on experience with microservices, Laravel, Node.js, React, Next.js, CMS platforms and open-source applications. Experienced with AWS, Vercel, Coolify, Dokploy, VPS and self-hosted production environments.
 </h3>
 </div>
 
